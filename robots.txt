@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://autoprimefunilaria.com.br/sitemap.xml
